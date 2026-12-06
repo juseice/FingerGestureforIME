@@ -1,4 +1,4 @@
-# OpenXR Hands Tracking Sample
+# OpenXR Hands Tracking Sample + gesture input prototype
 
 ## Overview
 The extensions `XR_EXT_hand_tracking`, `XR_FB_hand_tracking_mesh`, `XR_FB_hand_tracking_capsules`, and `XR_FB_hand_tracking_aim` work together to allow applications to interact with the hand tracking functionality of the device.
@@ -8,9 +8,11 @@ The extensions `XR_EXT_hand_tracking`, `XR_FB_hand_tracking_mesh`, `XR_FB_hand_t
 * `XR_FB_hand_tracking_capsules` allows an application to get a list of capsules that represent the volume of the hand when using the XR_EXT_hand_tracking extension.
 * `XR_FB_hand_tracking_aim` allows an application to get a set of basic gesture states for the hand when using the XR_EXT_hand_tracking extension.
 
+You can now test the model prediction of finger movement in this application.
+
 ## The Sample
 In this sample, the user is able to toggle between mesh, capsules, and joints on the hand model by selecting a button using a gesture with hand tracking.
-![screen_shot](images/screen_shot.png)
+Add a finger gesture detection and some model to predict the movement. Also with a simple test. Store the raw data on the headset. Please clear the data from time to time.
 
 
 ## TinyUI sizing note
